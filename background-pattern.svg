@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00ffcc" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#4a7bff" stop-opacity="0.08"/>
+    </linearGradient>
+    <radialGradient id="g2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00ffcc" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00ffcc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="80" height="80" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2" fill="#00ffcc" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="url(#dots)"/>
+  <g transform="translate(150 120)">
+    <circle cx="120" cy="100" r="90" fill="url(#g2)"/>
+    <circle cx="120" cy="100" r="60" fill="none" stroke="#00ffcc" stroke-opacity="0.18" stroke-width="2"/>
+    <line x1="120" y1="10" x2="120" y2="190" stroke="#00ffcc" stroke-opacity="0.15" stroke-width="2"/>
+    <circle cx="120" cy="10" r="6" fill="#00ffcc" fill-opacity="0.22"/>
+  </g>
+  <g transform="translate(760 280)">
+    <circle cx="100" cy="80" r="70" fill="url(#g2)"/>
+    <circle cx="100" cy="80" r="36" fill="none" stroke="#42a3ff" stroke-opacity="0.16" stroke-width="3"/>
+    <path d="M100 0 L100 40" stroke="#42a3ff" stroke-opacity="0.15" stroke-width="2"/>
+    <path d="M170 80 L210 80" stroke="#00ffcc" stroke-opacity="0.15" stroke-width="2"/>
+    <circle cx="100" cy="0" r="5" fill="#42a3ff" fill-opacity="0.2"/>
+  </g>
+  <g transform="translate(520 620)">
+    <rect x="0" y="0" width="220" height="120" rx="20" fill="url(#g1)" opacity="0.14"/>
+    <circle cx="44" cy="44" r="16" fill="#00ffcc" fill-opacity="0.22"/>
+    <circle cx="176" cy="74" r="12" fill="#42a3ff" fill-opacity="0.18"/>
+    <line x1="44" y1="44" x2="176" y2="74" stroke="#00ffcc" stroke-opacity="0.12" stroke-width="3"/>
+  </g>
+  <path d="M0 700 C250 620 500 830 760 760 C980 700 1100 820 1200 760" fill="none" stroke="#00ffcc" stroke-opacity="0.1" stroke-width="4" stroke-dasharray="16 12"/>
+</svg>
